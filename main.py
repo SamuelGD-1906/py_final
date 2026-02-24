@@ -5,11 +5,12 @@
 import sys
 import keyword
 
+
 # Constantes (convención en mayúsculas)
 PROMPT_NOMBRE = "Ingresa tu nombre: "
 PROMPT_EDAD = "Ingresa tu edad (en años): "
 PROMPT_ESTATURA = "Ingresa tu estatura (en metros, por ejemplo 1.68): "
-
+#otro cambio aca
 def es_identificador_valido(nombre: str) -> bool:
     """
     Verifica que 'nombre' sea un identificador válido en Python
